@@ -16,6 +16,12 @@ h2 {
   font-size: 24px;
   border-bottom: 1px solid #888888;
 }
+h3 {
+  border-bottom: 1px solid #e0ffff;
+}
+h4 {
+  border-bottom: 1px solid #00ff00;
+}
 .en {
   color: #2e7d6b;
 }
