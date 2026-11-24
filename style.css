@@ -6,6 +6,9 @@ body {
   line-height: 1.8;
   color: #222222;
 }
+title{
+  border-bottom: 5px solid #cce0ff;
+}
 h1 {
   border-bottom: 3px solid #f5b942;
 }
